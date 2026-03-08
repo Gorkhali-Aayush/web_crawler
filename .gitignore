@@ -1,0 +1,18 @@
+# Report & docs
+images/
+report_content.md
+TOC.md
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Database & logs
+crawler_data.db
+crawler.log
+crawler_state.json
+
+# Backups
+backups/
